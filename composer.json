@@ -2,6 +2,7 @@
     "name": "ganaconsulting/appointment-scheduler",
     "description": "Appointment scheduling building blocks for PHP: RingCentral Video meetings, calendar invites (.ics) and Google Calendar links.",
     "type": "library",
+    "license": "MIT",
     "keywords": ["ringcentral", "ringcentral-video", "appointments", "scheduling", "ics", "icalendar", "google-calendar"],
     "homepage": "https://github.com/ganaconsulting/appointment-scheduler",
     "authors": [
